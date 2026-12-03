@@ -1,0 +1,57 @@
+/* Exercice 4 - Mon fichier CSS */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menu */
+.menu {
+    background-color: #333333;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.menu a:hover {
+    color: yellow;
+}
+
+/* Contenu */
+.contenu {
+    width: 700px;
+    margin: 20px auto;
+}
+
+.bloc {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: navy;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
