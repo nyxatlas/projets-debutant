@@ -1,0 +1,55 @@
+/* Exercice 5 - style simple */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px 40px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+h2 {
+    color: #e67e22;
+    margin-top: 30px;
+}
+
+img {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Les images de la galerie sont côte à côte */
+.galerie {
+    display: flex;
+}
+
+figure {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+figure img {
+    width: 180px;
+}
+
+figcaption {
+    font-style: italic;
+    color: #555;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+td, th {
+    padding: 6px;
+}
+
+.bas {
+    margin-top: 30px;
+    color: gray;
+}
