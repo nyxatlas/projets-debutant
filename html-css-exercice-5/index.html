@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice 5 - Images et médias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Mes passions en images</h1>
+    <p>Exercice 5 : j'apprends à mettre des images, une vidéo et un son dans une page.</p>
+
+    <hr>
+
+    <h2>1. Une image simple</h2>
+    <!-- alt = texte affiché si l'image ne charge pas (et lu pour les personnes aveugles) -->
+    <img src="images/voiture.svg" alt="Dessin d'une voiture" width="250">
+
+    <h2>2. Des images avec une légende (figure)</h2>
+    <div class="galerie">
+        <figure>
+            <img src="images/voiture.svg" alt="Dessin d'une voiture">
+            <figcaption>Les voitures</figcaption>
+        </figure>
+        <figure>
+            <img src="images/manette.svg" alt="Dessin d'une manette de jeu">
+            <figcaption>Les jeux vidéo</figcaption>
+        </figure>
+        <figure>
+            <img src="images/code.svg" alt="Dessin d'un écran avec du code">
+            <figcaption>Le code</figcaption>
+        </figure>
+    </div>
+
+    <h2>3. Une image qui est un lien</h2>
+    <p>Clique sur l'image pour aller sur MDN :</p>
+    <a href="https://developer.mozilla.org/fr/docs/Web/HTML/Element/img" target="_blank">
+        <img src="images/code.svg" alt="Lien vers la page MDN sur les images" width="120">
+    </a>
+
+    <h2>4. Une vidéo</h2>
+    <!-- controls = affiche les boutons lecture / pause / volume -->
+    <video controls width="400">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        Votre navigateur ne peut pas lire la vidéo.
+    </video>
+
+    <h2>5. Un son</h2>
+    <audio controls>
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+        Votre navigateur ne peut pas lire le son.
+    </audio>
+
+    <hr>
+
+    <h2>Ce que j'ai appris</h2>
+    <table border="1">
+        <tr>
+            <th>Balise</th>
+            <th>A quoi elle sert</th>
+        </tr>
+        <tr>
+            <td>&lt;img&gt;</td>
+            <td>Afficher une image (src = le fichier, alt = la description)</td>
+        </tr>
+        <tr>
+            <td>&lt;figure&gt; et &lt;figcaption&gt;</td>
+            <td>Mettre une légende sous une image</td>
+        </tr>
+        <tr>
+            <td>&lt;video&gt;</td>
+            <td>Mettre une vidéo avec des boutons (controls)</td>
+        </tr>
+        <tr>
+            <td>&lt;audio&gt;</td>
+            <td>Mettre un son</td>
+        </tr>
+    </table>
+
+    <p class="bas">Exercice fait par Théo - <a href="../">Retour aux exercices</a></p>
+
+</body>
+</html>
