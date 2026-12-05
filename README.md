@@ -11,6 +11,8 @@ Mes premiers projets en développement web, réalisés pendant ma préparation a
 | [html-css-exercice-3](./html-css-exercice-3) | 3e site : mon premier CSS, écrit directement dans la page (couleurs, polices, classe) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-3/) |
 | [html-css-exercice-4](./html-css-exercice-4) | 4e site : un mini CV avec un fichier CSS séparé (en-tête, menu, blocs, pied de page) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-4/) |
 | [html-css-exercice-5](./html-css-exercice-5) | 5e site : mes passions en images (images, légendes, image-lien, vidéo et son) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-5/) |
+| [html-css-exercice-6](./html-css-exercice-6) | 6e site : mes projets présentés en cartes, rangées avec Flexbox | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-6/) |
+| [portfolio-simple](./portfolio-simple) | Mon portfolio BTS SIO en version simple : présentation, compétences, projets, parcours, veille et CV | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/portfolio-simple/) |
 
 ## Ce que j'ai appris
 
@@ -48,6 +50,14 @@ Mes premiers projets en développement web, réalisés pendant ma préparation a
 - Transformer une image en lien
 - Ajouter une vidéo (`video`) et un son (`audio`) avec des boutons (`controls`)
 - Mettre des images côte à côte avec `display: flex`
+
+**Exercice 6**
+- Mettre des blocs côte à côte avec `display: flex`
+- Espacer les blocs avec `gap`
+- Passer à la ligne automatiquement avec `flex-wrap: wrap`
+- Placer les éléments avec `justify-content` et `align-items` (à gauche, à droite, au centre)
+- Donner la même largeur à plusieurs blocs avec `flex: 1`
+- Compter le padding dans la largeur avec `box-sizing: border-box`
 
 ---
 Auteur : Théo Dorival (nyxatlas)
