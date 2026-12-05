@@ -1,0 +1,140 @@
+/* Exercice 6 - Mise en page avec Flexbox */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete : display flex met le logo et le menu sur la meme ligne */
+.entete {
+    display: flex;
+    justify-content: space-between; /* un element a gauche, l'autre a droite */
+    align-items: center;            /* centre verticalement */
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Le menu est lui aussi en flex, avec un espace entre les liens */
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    width: 900px;
+    margin: 30px auto;
+}
+
+h1 {
+    color: #222831;
+}
+
+h2 {
+    color: #00adb5;
+    margin-top: 40px;
+}
+
+.intro {
+    color: #666666;
+}
+
+/* Les cartes : flex-wrap permet de passer a la ligne quand il n'y a plus de place */
+.cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.carte {
+    width: 280px;
+    box-sizing: border-box; /* la largeur compte aussi le padding et la bordure */
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.carte:hover {
+    border-color: #00adb5;
+}
+
+.carte h3 {
+    margin: 5px 0 10px 0;
+}
+
+.etiquette {
+    display: inline-block;
+    background-color: #00adb5;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin: 0;
+}
+
+.langages {
+    color: #888888;
+    font-size: 13px;
+}
+
+/* Les outils : flex: 1 donne la meme largeur a chaque bloc */
+.outils {
+    display: flex;
+    gap: 20px;
+}
+
+.outil {
+    flex: 1;
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Bloc centre horizontalement et verticalement */
+.centre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    background-color: white;
+    border: 2px dashed #00adb5;
+    border-radius: 8px;
+}
+
+.centre a {
+    color: #00adb5;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
