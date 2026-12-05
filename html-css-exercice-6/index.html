@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Exercice 6 - Mes projets en cartes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- L'en-tete : le logo a gauche et le menu a droite grace a flexbox -->
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+<div class="menu">
+<a href="#projets">Projets</a>
+<a href="#outils">Outils</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+
+<div class="contenu">
+
+<h1>Mes projets en cartes</h1>
+<p class="intro">Dans cet exercice j'apprends Flexbox pour ranger des blocs côte à côte.</p>
+
+<!-- Les cartes : la div "cartes" est en display: flex -->
+<h2 id="projets">Mes projets</h2>
+<div class="cartes">
+
+<div class="carte">
+<p class="etiquette">Site web</p>
+<h3>KT dev</h3>
+<p>Une boutique de sites web prêts à l'emploi, créée avec un ami.</p>
+<p class="langages">HTML · CSS · JavaScript</p>
+</div>
+
+<div class="carte">
+<p class="etiquette">E-commerce</p>
+<h3>KS2D</h3>
+<p>Un site de vente en ligne avec des comptes clients et un panier.</p>
+<p class="langages">HTML · CSS · JavaScript</p>
+</div>
+
+<div class="carte">
+<p class="etiquette">Communauté</p>
+<h3>Notoria</h3>
+<p>Un site avec des comptes, des fiches membres et des équipages.</p>
+<p class="langages">HTML · CSS · PHP</p>
+</div>
+
+<div class="carte">
+<p class="etiquette">Outil perso</p>
+<h3>Espace de Nyx</h3>
+<p>Un tableau de bord pour mes objectifs, mon budget et mes tâches.</p>
+<p class="langages">HTML · CSS · JavaScript</p>
+</div>
+
+<div class="carte">
+<p class="etiquette">Programme</p>
+<h3>Jarvis</h3>
+<p>Un petit assistant intelligent qui répond à mes questions.</p>
+<p class="langages">Python</p>
+</div>
+
+<div class="carte">
+<p class="etiquette">Site vitrine</p>
+<h3>Fade Studio</h3>
+<p>Le site d'un salon de barbier avec une page de réservation.</p>
+<p class="langages">HTML · CSS · JavaScript</p>
+</div>
+
+</div>
+
+<!-- Une ligne de 3 blocs qui prennent chacun la meme place (flex: 1) -->
+<h2 id="outils">Mes outils</h2>
+<div class="outils">
+<div class="outil"><strong>VS Code</strong><br>pour écrire mon code</div>
+<div class="outil"><strong>GitHub</strong><br>pour ranger mes projets</div>
+<div class="outil"><strong>phpMyAdmin</strong><br>pour mes bases de données</div>
+</div>
+
+<!-- Un bloc centre au milieu grace a justify-content et align-items -->
+<h2 id="contact">Contact</h2>
+<div class="centre">
+<p>Une idée de site ? <a href="mailto:m.dorival.t@gmail.com">Écrivez-moi</a></p>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 6 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+</body>
+</html>
