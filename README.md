@@ -12,7 +12,8 @@ Mes premiers projets en développement web, réalisés pendant ma préparation a
 | [html-css-exercice-4](./html-css-exercice-4) | 4e site : un mini CV avec un fichier CSS séparé (en-tête, menu, blocs, pied de page) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-4/) |
 | [html-css-exercice-5](./html-css-exercice-5) | 5e site : mes passions en images (images, légendes, image-lien, vidéo et son) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-5/) |
 | [html-css-exercice-6](./html-css-exercice-6) | 6e site : mes projets présentés en cartes, rangées avec Flexbox | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-6/) |
-| [portfolio-simple](./portfolio-simple) | Mon portfolio BTS SIO en version simple : présentation, compétences, projets, parcours, veille et CV | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/portfolio-simple/) |
+
+Mon portfolio est dans son propre dépôt : [nyxatlas/portfolio](https://github.com/nyxatlas/portfolio) ([voir le site](https://nyxatlas.github.io/portfolio/)).
 
 ## Ce que j'ai appris
 
