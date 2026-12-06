@@ -12,6 +12,7 @@ Mes premiers projets en développement web, réalisés pendant ma préparation a
 | [html-css-exercice-4](./html-css-exercice-4) | 4e site : un mini CV avec un fichier CSS séparé (en-tête, menu, blocs, pied de page) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-4/) |
 | [html-css-exercice-5](./html-css-exercice-5) | 5e site : mes passions en images (images, légendes, image-lien, vidéo et son) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-5/) |
 | [html-css-exercice-6](./html-css-exercice-6) | 6e site : mes projets présentés en cartes, rangées avec Flexbox | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-6/) |
+| [html-css-exercice-7](./html-css-exercice-7) | 7e site : une page responsive (ordinateur et téléphone) avec un formulaire de devis stylé | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-7/) |
 
 Mon portfolio est dans son propre dépôt : [nyxatlas/portfolio](https://github.com/nyxatlas/portfolio) ([voir le site](https://nyxatlas.github.io/portfolio/)).
 
@@ -59,6 +60,14 @@ Mon portfolio est dans son propre dépôt : [nyxatlas/portfolio](https://github.
 - Placer les éléments avec `justify-content` et `align-items` (à gauche, à droite, au centre)
 - Donner la même largeur à plusieurs blocs avec `flex: 1`
 - Compter le padding dans la largeur avec `box-sizing: border-box`
+
+**Exercice 7**
+- Adapter le site au téléphone avec la balise `meta viewport`
+- Écrire des règles qui changent selon la taille de l'écran avec `@media (max-width: ...)`
+- Passer des blocs les uns sous les autres avec `flex-direction: column`
+- Utiliser `max-width` au lieu de `width` pour qu'un bloc puisse rétrécir
+- Styliser un formulaire : `input`, `select`, `textarea`, boutons radio, case à cocher et bouton
+- Changer le style d'un champ quand on clique dedans avec `:focus`
 
 ---
 Auteur : Théo Dorival (nyxatlas)
