@@ -13,6 +13,7 @@ Mes premiers projets en développement web, réalisés pendant ma préparation a
 | [html-css-exercice-5](./html-css-exercice-5) | 5e site : mes passions en images (images, légendes, image-lien, vidéo et son) | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-5/) |
 | [html-css-exercice-6](./html-css-exercice-6) | 6e site : mes projets présentés en cartes, rangées avec Flexbox | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-6/) |
 | [html-css-exercice-7](./html-css-exercice-7) | 7e site : une page responsive (ordinateur et téléphone) avec un formulaire de devis stylé | HTML, CSS | [Ouvrir](https://nyxatlas.github.io/projets-debutant/html-css-exercice-7/) |
+| [js-exercice-8](./js-exercice-8) | 8e site : mon premier JavaScript (compteur, message de bienvenue, afficher/cacher, couleur au hasard, mode sombre) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-debutant/js-exercice-8/) |
 
 Mon portfolio est dans son propre dépôt : [nyxatlas/portfolio](https://github.com/nyxatlas/portfolio) ([voir le site](https://nyxatlas.github.io/portfolio/)).
 
@@ -68,6 +69,18 @@ Mon portfolio est dans son propre dépôt : [nyxatlas/portfolio](https://github.
 - Utiliser `max-width` au lieu de `width` pour qu'un bloc puisse rétrécir
 - Styliser un formulaire : `input`, `select`, `textarea`, boutons radio, case à cocher et bouton
 - Changer le style d'un champ quand on clique dedans avec `:focus`
+
+**Exercice 8**
+- Relier un fichier JavaScript à la page avec `<script src="script.js">`
+- Récupérer un élément avec `document.getElementById()`
+- Réagir à un clic avec `addEventListener("click", ...)`
+- Utiliser des variables (`let` et `const`) et écrire des fonctions
+- Faire des conditions avec `if` / `else`
+- Modifier le texte avec `textContent` et lire un champ avec `.value`
+- Ajouter ou enlever une classe avec `classList.toggle()` et `classList.contains()`
+- Changer le style depuis le JavaScript (`element.style`)
+- Utiliser un tableau, `Math.random()` et `Math.floor()` pour choisir au hasard
+- Répéter une action avec une boucle `while`
 
 ---
 Auteur : Théo Dorival (nyxatlas)
