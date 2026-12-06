@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- Cette ligne est obligatoire pour que le site s'adapte au telephone -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 7 - Site responsive et formulaire</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+<div class="menu">
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+
+<div class="contenu">
+
+<h1>Un site qui s'adapte à tous les écrans</h1>
+<p class="intro">Réduis la largeur de la fenêtre : sur téléphone, les blocs passent les uns sous les autres.</p>
+
+<!-- Les services : 3 colonnes sur ordinateur, 1 colonne sur telephone -->
+<h2 id="services">Mes services</h2>
+<div class="services">
+
+<div class="service">
+<h3>Site vitrine</h3>
+<p>Une page simple et claire pour présenter une activité.</p>
+<p class="prix">À partir de 300 €</p>
+</div>
+
+<div class="service">
+<h3>Site e-commerce</h3>
+<p>Une boutique en ligne avec un catalogue et un panier.</p>
+<p class="prix">Sur devis</p>
+</div>
+
+<div class="service">
+<h3>Dashboard</h3>
+<p>Un tableau de bord pour suivre ses objectifs et son budget.</p>
+<p class="prix">À partir de 150 €</p>
+</div>
+
+</div>
+
+<!-- Le formulaire de contact -->
+<h2 id="contact">Demander un devis</h2>
+<form class="formulaire" action="#" method="post">
+
+<div class="ligne">
+<div class="champ">
+<label for="nom">Nom</label>
+<input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+</div>
+<div class="champ">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" placeholder="vous@exemple.fr" required>
+</div>
+</div>
+
+<div class="champ">
+<label for="service">Service souhaité</label>
+<select id="service" name="service">
+<option>Site vitrine</option>
+<option>Site e-commerce</option>
+<option>Dashboard</option>
+<option>Autre</option>
+</select>
+</div>
+
+<div class="champ">
+<label>Budget</label>
+<div class="choix">
+<label><input type="radio" name="budget" value="petit" checked> Moins de 300 €</label>
+<label><input type="radio" name="budget" value="moyen"> 300 à 800 €</label>
+<label><input type="radio" name="budget" value="grand"> Plus de 800 €</label>
+</div>
+</div>
+
+<div class="champ">
+<label for="message">Votre projet</label>
+<textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet en quelques lignes"></textarea>
+</div>
+
+<label class="case"><input type="checkbox" name="rgpd" required> J'accepte d'être recontacté au sujet de ma demande</label>
+
+<button type="submit">Envoyer ma demande</button>
+
+</form>
+
+</div>
+
+<div class="pied">
+<p>Exercice 7 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+</body>
+</html>
