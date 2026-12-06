@@ -1,0 +1,176 @@
+/* Exercice 8 - Style de la page */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* Le theme sombre : le JavaScript ajoute la classe "sombre" sur le body */
+body.sombre {
+    background-color: #1b1f24;
+    color: #eeeeee;
+}
+
+body.sombre .bloc {
+    background-color: #2a2f36;
+    border-color: #3a414a;
+}
+
+body.sombre h1 {
+    color: #eeeeee;
+}
+
+/* En-tete */
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 28px;
+}
+
+.intro {
+    color: #888888;
+}
+
+/* Les 4 blocs : 2 par ligne */
+.blocs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.bloc {
+    width: calc(50% - 10px);
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.bloc h2 {
+    color: #00adb5;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+/* Le compteur */
+.nombre {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.boutons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Les boutons */
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+button.gris {
+    background-color: #888888;
+}
+
+button.petit {
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+/* Le champ du prenom */
+input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* La classe "cache" rend un element invisible */
+.cache {
+    display: none;
+}
+
+#secret {
+    background-color: #e6f7f8;
+    color: #007d83;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Le carre de couleur */
+#carre {
+    width: 100px;
+    height: 100px;
+    background-color: #00adb5;
+    border-radius: 8px;
+    margin: 0 auto 15px auto;
+}
+
+.bloc:last-child {
+    text-align: center;
+}
+
+.petit-texte {
+    font-size: 13px;
+    color: #888888;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* Sur telephone : un bloc par ligne */
+@media (max-width: 700px) {
+    .bloc {
+        width: 100%;
+    }
+}
