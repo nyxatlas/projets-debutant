@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 8 - Mon premier JavaScript</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+<!-- Ce bouton change le theme de la page (clair / sombre) -->
+<button id="bouton-theme" class="petit">Mode sombre</button>
+</div>
+
+<div class="contenu">
+
+<h1>Mon premier JavaScript</h1>
+<p class="intro">Dans cet exercice, les boutons font vraiment quelque chose : le JavaScript modifie la page.</p>
+
+<div class="blocs">
+
+<!-- 1. Un compteur -->
+<div class="bloc">
+<h2>1. Un compteur</h2>
+<p class="nombre" id="compteur">0</p>
+<div class="boutons">
+<button id="moins">- 1</button>
+<button id="plus">+ 1</button>
+<button id="zero" class="gris">Remettre à 0</button>
+</div>
+</div>
+
+<!-- 2. Dire bonjour avec ce que l'utilisateur ecrit -->
+<div class="bloc">
+<h2>2. Dire bonjour</h2>
+<input type="text" id="prenom" placeholder="Écris ton prénom">
+<button id="bouton-bonjour">Valider</button>
+<p id="message">...</p>
+</div>
+
+<!-- 3. Afficher ou cacher un texte -->
+<div class="bloc">
+<h2>3. Afficher / cacher</h2>
+<button id="bouton-secret">Afficher le secret</button>
+<p id="secret" class="cache">Mon objectif : trouver une alternance en développement web !</p>
+</div>
+
+<!-- 4. Changer la couleur d'un carre au hasard -->
+<div class="bloc">
+<h2>4. Couleur au hasard</h2>
+<div id="carre"></div>
+<button id="bouton-couleur">Changer la couleur</button>
+<p class="petit-texte" id="code-couleur">#00adb5</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 8 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<!-- Le fichier JavaScript est relie a la fin de la page, une fois que tout le HTML est charge -->
+<script src="script.js"></script>
+</body>
+</html>
