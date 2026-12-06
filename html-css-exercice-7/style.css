@@ -1,0 +1,203 @@
+/* Exercice 7 - Responsive (@media) et formulaire stylé */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #00adb5;
+}
+
+/* Contenu : max-width au lieu de width pour que le bloc puisse retrecir */
+.contenu {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 28px;
+}
+
+h2 {
+    color: #00adb5;
+    margin-top: 40px;
+}
+
+.intro {
+    color: #666666;
+}
+
+/* Services : 3 blocs cote a cote */
+.services {
+    display: flex;
+    gap: 20px;
+}
+
+.service {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.service h3 {
+    margin-top: 0;
+}
+
+.prix {
+    color: #00adb5;
+    font-weight: bold;
+}
+
+/* ---------- Formulaire ---------- */
+.formulaire {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.ligne {
+    display: flex;
+    gap: 20px;
+}
+
+.ligne .champ {
+    flex: 1;
+}
+
+.champ {
+    margin-bottom: 18px;
+}
+
+.champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* Tous les champs ont le meme style */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+}
+
+/* Quand on clique dans un champ (:focus) la bordure change de couleur */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #00adb5;
+    outline: none;
+}
+
+/* Les boutons radio les uns a cote des autres */
+.choix {
+    display: flex;
+    gap: 20px;
+}
+
+.choix label {
+    font-weight: normal;
+}
+
+.case {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* ---------- Responsive ---------- */
+/* Ces regles s'appliquent seulement quand l'ecran fait 700px de large ou moins */
+@media (max-width: 700px) {
+
+    .entete {
+        padding: 10px 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    /* Les blocs passent les uns sous les autres */
+    .services,
+    .ligne,
+    .choix {
+        flex-direction: column;
+    }
+
+    .choix {
+        gap: 8px;
+    }
+
+    /* Le bouton prend toute la largeur sur telephone */
+    button {
+        width: 100%;
+    }
+}
